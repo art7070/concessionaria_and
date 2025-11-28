@@ -11,8 +11,8 @@ print("CADASTRO INICIAL DO CLIENTE")
 # -----------------------------------------
 # Criamos um dicionário chamado "cliente" para guardar informações importantes.
 cliente = {
-    "nome": input("Digite seu nome: "),          # Guarda o nome do cliente
-    "email": input("Digite seu e-mail: "),       # Guarda o e-mail
+    "nome": input("Digite seu nome: ").lower(),         # Guarda o nome do cliente
+    "email": input("Digite seu e-mail: ").lower(),       # Guarda o e-mail
     "saldo": float(input("Digite seu saldo inicial (R$): "))  # Saldo convertido para float
 }
 # -----------------------------------------
@@ -63,8 +63,8 @@ def vender_veiculo():
     print("\n--- VENDA DE VEÍCULO ---")
 
     # Usuário informa modelo de veículo
-    modelo = input("Digite o modelo do veículo: ")
-    marca = input("Digite a marca do veículo: ")
+    modelo = input("Digite o modelo do veículo: ").lower(),
+    marca = input("Digite a marca do veículo: ").lower(),
     # Verifica se o veículo existe na tabela de preços
     if modelo not in tabela_fipe:
         print("Este veículo não está na tabela de referência. Venda não realizada.")
@@ -185,4 +185,5 @@ while True:
             break # Encerra o loop e finaliza o programa
         case _:
             print("Opção inválida. Tente novamente.")
+
  
